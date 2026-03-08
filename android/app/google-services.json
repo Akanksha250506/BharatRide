@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "129880792182",
+    "project_id": "bharat-ride",
+    "storage_bucket": "bharat-ride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129880792182:android:536b17dbc4ecdfa591d357",
+        "android_client_info": {
+          "package_name": "com.bharatride.app.bharat_ride"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "129880792182-n3oajcb6fcagmla8i8atd6f5esaqrjsv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bharatride.app.bharat_ride",
+            "certificate_hash": "333d2884337f07c70f5e0ee7314e62bb85170000"
+          }
+        },
+        {
+          "client_id": "129880792182-sgpckpfi0on1o1fbupv932iljeu991q1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjqiaOF6JBlU9npmrwXl5kRq_ilmgV9YU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "129880792182-sgpckpfi0on1o1fbupv932iljeu991q1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,3943 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type": "Feature", "properties": {"name": "Colaba Bus Station", "route_ref": "9"}, "geometry": {"type": "Point", "coordinates": [72.8700, 18.9218]}},
+    {"type": "Feature", "properties": {"name": "Nadkarni Park", "route_ref": "9"}, "geometry": {"type": "Point", "coordinates": [72.8800, 18.9300]}},
+    {"type": "Feature", "properties": {"name": "Hutatma Chowk", "route_ref": "10L"}, "geometry": {"type": "Point", "coordinates": [72.8300, 18.9500]}},
+    {"type": "Feature", "properties": {"name": "Ghatkopar Bus Station", "route_ref": "10L"}, "geometry": {"type": "Point", "coordinates": [72.9200, 19.0800]}},
+    {"type": "Feature", "properties": {"name": "Navy Nagar", "route_ref": "11 L"}, "geometry": {"type": "Point", "coordinates": [72.8100, 18.9000]}},
+    {"type": "Feature", "properties": {"name": "Bandra Colony", "route_ref": "11 L"}, "geometry": {"type": "Point", "coordinates": [72.8400, 19.0600]}},
+    {"type": "Feature", "properties": {"name": "Swami.Dayanand S Chowk", "route_ref": "12L"}, "geometry": {"type": "Point", "coordinates": [72.8500, 19.0100]}},
+    {"type": "Feature", "properties": {"name": "Goregaon Depot", "route_ref": "12L"}, "geometry": {"type": "Point", "coordinates": [72.8600, 19.1700]}},
+    {"type": "Feature", "properties": {"name": "Backbay Depot", "route_ref": "14"}, "geometry": {"type": "Point", "coordinates": [72.8200, 18.9700]}},
+    {"type": "Feature", "properties": {"name": "Anik Depot", "route_ref": "14"}, "geometry": {"type": "Point", "coordinates": [72.8900, 19.0200]}},
+    
+      {"type": "Feature",
+      "properties": {
+        "@id": "node/2128607198",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8416791,
+          19.0398372
+        ]
+      },
+      "id": "node/2128607198"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2317278914",
+        "bus": "yes",
+        "check_date:shelter": "2023-07-15",
+        "highway": "bus_stop",
+        "name": "Jeejabhai Bhosale Junction",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9055478,
+          19.0693281
+        ]
+      },
+      "id": "node/2317278914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2317279161",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Chedda Nagar",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "ref": "3861,",
+        "route_ref": "126,",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.904372,
+          19.0687175
+        ]
+      },
+      "id": "node/2317279161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2317279162",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Chedda Nagar",
+        "public_transport": "platform",
+        "ref": "3861,",
+        "route_ref": "126,",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9047598,
+          19.0693463
+        ]
+      },
+      "id": "node/2317279162"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2895364109",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Everard Nagar",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "source": "502,504,353"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8751884,
+          19.0510806
+        ]
+      },
+      "id": "node/2895364109"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2895364110",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Everard Nagar",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "source": "402"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8754147,
+          19.0511591
+        ]
+      },
+      "id": "node/2895364110"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2895365401",
+        "highway": "bus_stop",
+        "name": "Everard Nagar",
+        "operator": "BEST",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8749009,
+          19.0505635
+        ]
+      },
+      "id": "node/2895365401"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2966429908",
+        "bench": "yes",
+        "bus": "yes",
+        "description": "Route Nos. - 62, 87, 181, 303, 39; BKC 1, 2, 10, 11, 12, 13, 22, 25",
+        "highway": "bus_stop",
+        "name": "Citi Bank BKC",
+        "public_transport": "platform",
+        "ref": "3861,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8677446,
+          19.0685222
+        ]
+      },
+      "id": "node/2966429908"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2966429909",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Citi Bank BKC",
+        "public_transport": "platform",
+        "ref": "3861,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8677425,
+          19.068917
+        ]
+      },
+      "id": "node/2966429909"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2966429910",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "MTNL Telephone Exchange BKC",
+        "public_transport": "platform",
+        "ref": "3941,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8714701,
+          19.070705
+        ]
+      },
+      "id": "node/2966429910"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2966429911",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "MTNL Telephone Exchange BKC",
+        "public_transport": "platform",
+        "ref": "3941,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8715467,
+          19.0711079
+        ]
+      },
+      "id": "node/2966429911"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3125655773",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shankar Mandir Stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8974533,
+          19.0284541
+        ]
+      },
+      "id": "node/3125655773"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3204171920",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Postal Colony",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8934087,
+          19.0615161
+        ]
+      },
+      "id": "node/3204171920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3204171921",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Postal Colony",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.893718,
+          19.0612837
+        ]
+      },
+      "id": "node/3204171921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3204472731",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chembur Naka",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8934237,
+          19.0542102
+        ]
+      },
+      "id": "node/3204472731"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3204480436",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kumbharwada",
+        "name:en": "Kumbharwada",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8919114,
+          19.0541889
+        ]
+      },
+      "id": "node/3204480436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3204485312",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shankar Deol",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8972115,
+          19.0289047
+        ]
+      },
+      "id": "node/3204485312"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3205771863",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "GTB Nagar bustop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8660211,
+          19.0375439
+        ]
+      },
+      "id": "node/3205771863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3205774856",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lokmanya Tilak hospital",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8614909,
+          19.0372203
+        ]
+      },
+      "id": "node/3205774856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3206218502",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Priyadarshini Bus Stop",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8797934,
+          19.052385
+        ]
+      },
+      "id": "node/3206218502"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3206269274",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Priyadarshini",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "ref": "26134",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8795023,
+          19.0526133
+        ]
+      },
+      "id": "node/3206269274"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207677587",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nehru Nagar- Kurla",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8837422,
+          19.0617135
+        ]
+      },
+      "id": "node/3207677587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207678748",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kurla ST Depot",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8828625,
+          19.0581845
+        ]
+      },
+      "id": "node/3207678748"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207678780",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kurla S T Depot",
+        "operator": "BEST",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8839847,
+          19.0566368
+        ]
+      },
+      "id": "node/3207678780"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207678781",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shiv Shrusti",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8827444,
+          19.05534
+        ]
+      },
+      "id": "node/3207678781"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207682357",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Priyadarshini Chunabhatti",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8810985,
+          19.0538077
+        ]
+      },
+      "id": "node/3207682357"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207682361",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shiv Shrusti",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8823689,
+          19.0551068
+        ]
+      },
+      "id": "node/3207682361"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207683449",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Priyadarshini",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8801854,
+          19.0530974
+        ]
+      },
+      "id": "node/3207683449"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207701503",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "S.G.Barve Marg Jun.(Thakkar Bappa)",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8866524,
+          19.0577155
+        ]
+      },
+      "id": "node/3207701503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207718347",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kamgaar Nagar",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8855608,
+          19.0591834
+        ]
+      },
+      "id": "node/3207718347"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207720197",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "S.G.Barve Marg Jun (Thakkar Bappa )",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8867168,
+          19.0577079
+        ]
+      },
+      "id": "node/3207720197"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207720278",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kamgaar Nagar",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8859707,
+          19.0604559
+        ]
+      },
+      "id": "node/3207720278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207720434",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "S.G.Barve Marg Jn.",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8878253,
+          19.0574236
+        ]
+      },
+      "id": "node/3207720434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207732982",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "S.G.Barve Marg Jn.",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8882584,
+          19.0571586
+        ]
+      },
+      "id": "node/3207732982"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3218898828",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Narayana Guru",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.909099,
+          19.0610068
+        ]
+      },
+      "id": "node/3218898828"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3289565941",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kapadia Nagar",
+        "public_transport": "platform",
+        "ref": "3939,",
+        "route_ref": "126,",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8726577,
+          19.075081
+        ]
+      },
+      "id": "node/3289565941"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3464562701",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mayors Bungalow",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8374441,
+          19.0285848
+        ]
+      },
+      "id": "node/3464562701"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3467500468",
+        "alt_name": "P.Mohd Rafi Chok",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Bandra Station Road (W)",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8380674,
+          19.0535401
+        ]
+      },
+      "id": "node/3467500468"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3467500590",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "P.Mohd Rafi Chowk",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8383231,
+          19.0514594
+        ]
+      },
+      "id": "node/3467500590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3467500693",
+        "alt_name": "P.Mohd Rafi Chowk",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Bandra Station Road (W)",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8376574,
+          19.0545381
+        ]
+      },
+      "id": "node/3467500693"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3529531729",
+        "highway": "bus_stop",
+        "name": "Chembur Colony"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8935618,
+          19.0440704
+        ]
+      },
+      "id": "node/3529531729"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3529572106",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "sandu wadi",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8974857,
+          19.0533797
+        ]
+      },
+      "id": "node/3529572106"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3530947552",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "thakkar Bappa colony",
+        "operator": "lekhraj",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8870031,
+          19.0588081
+        ]
+      },
+      "id": "node/3530947552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3530954289",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "thakkar Bappa colony",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8871131,
+          19.0588043
+        ]
+      },
+      "id": "node/3530954289"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3534580595",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "neeta volvo",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8991655,
+          19.0529281
+        ]
+      },
+      "id": "node/3534580595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3547849364",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "N G ACHARYA COLLEGE BUS STOP",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9078559,
+          19.0585892
+        ]
+      },
+      "id": "node/3547849364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3926507483",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Kalanagar Bus Station",
+        "note": "Lines: 46, 52, 70, 75, 180, 473, 11, 255, 348, 355, 356, 375, 448, 505, C-72",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8470962,
+          19.0534895
+        ]
+      },
+      "id": "node/3926507483"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4312118497",
+        "highway": "bus_stop",
+        "name": "Vasinaka Bus Stop "
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8962597,
+          19.0328611
+        ]
+      },
+      "id": "node/4312118497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4312136399",
+        "highway": "bus_stop",
+        "name": "Vasinaka Bus Stop "
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8961803,
+          19.0329566
+        ]
+      },
+      "id": "node/4312136399"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4328161660",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8450002,
+          19.0560018
+        ]
+      },
+      "id": "node/4328161660"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4328161661",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8452054,
+          19.0560195
+        ]
+      },
+      "id": "node/4328161661"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4328161664",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8450511,
+          19.0561666
+        ]
+      },
+      "id": "node/4328161664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4328161665",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8451665,
+          19.056178
+        ]
+      },
+      "id": "node/4328161665"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4465931800",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Samaj mandir hall",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8689282,
+          19.039572
+        ]
+      },
+      "id": "node/4465931800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4483785591",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8542607,
+          19.0304901
+        ]
+      },
+      "id": "node/4483785591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4483809689",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8542242,
+          19.0325733
+        ]
+      },
+      "id": "node/4483809689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4725618195",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Pratiksha Nagar Depot",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8746772,
+          19.0446502
+        ]
+      },
+      "id": "node/4725618195"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4725618196",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Sunder Vihar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.872879,
+          19.0430599
+        ]
+      },
+      "id": "node/4725618196"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4725621194",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Mala Garden",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8702705,
+          19.0415353
+        ]
+      },
+      "id": "node/4725621194"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4844717540",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Man Mandir",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8646153,
+          19.0454551
+        ]
+      },
+      "id": "node/4844717540"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5332861141",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Bandra Bus Station West",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.839862,
+          19.0548058
+        ]
+      },
+      "id": "node/5332861141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5332861142",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Bandra Bus Station West",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8398864,
+          19.054849
+        ]
+      },
+      "id": "node/5332861142"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5332861143",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bandra Talao",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8377522,
+          19.0585751
+        ]
+      },
+      "id": "node/5332861143"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5332861144",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bandra Talao",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837626,
+          19.0590218
+        ]
+      },
+      "id": "node/5332861144"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5448604822",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8607785,
+          19.0378047
+        ]
+      },
+      "id": "node/5448604822"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5448604921",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8491212,
+          19.019903
+        ]
+      },
+      "id": "node/5448604921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5448605221",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rani Laxmibai Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8625603,
+          19.0410681
+        ]
+      },
+      "id": "node/5448605221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5448605222",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8679898,
+          19.0484457
+        ]
+      },
+      "id": "node/5448605222"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5448605223",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8841543,
+          19.0541648
+        ]
+      },
+      "id": "node/5448605223"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470234223",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8604997,
+          19.0750002
+        ]
+      },
+      "id": "node/5470234223"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470234224",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8607916,
+          19.0732017
+        ]
+      },
+      "id": "node/5470234224"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470234225",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8652369,
+          19.0718209
+        ]
+      },
+      "id": "node/5470234225"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470234226",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sahakar Nagar",
+        "public_transport": "platform",
+        "ref": "3938,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8940799,
+          19.0650193
+        ]
+      },
+      "id": "node/5470234226"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470237924",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8470091,
+          19.0752316
+        ]
+      },
+      "id": "node/5470237924"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470237925",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8497036,
+          19.074121
+        ]
+      },
+      "id": "node/5470237925"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470237926",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Jeejabhai Bhosale Junction",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9058934,
+          19.0700586
+        ]
+      },
+      "id": "node/5470237926"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470238121",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8523039,
+          19.0738808
+        ]
+      },
+      "id": "node/5470238121"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470238122",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8607082,
+          19.0748805
+        ]
+      },
+      "id": "node/5470238122"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5470238123",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8626526,
+          19.071028
+        ]
+      },
+      "id": "node/5470238123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506317374",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "I.C.I.C.I Junction",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8614781,
+          19.065606
+        ]
+      },
+      "id": "node/5506317374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506317375",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Reserve Bank of India",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8532337,
+          19.0576673
+        ]
+      },
+      "id": "node/5506317375"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320532",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ICICI/BKC Police Station Bus Stop",
+        "public_transport": "platform",
+        "ref": "62;181;303;310"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.861522,
+          19.064987
+        ]
+      },
+      "id": "node/5506320532"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320552",
+        "bus": "yes",
+        "description": "Route Nos. - 62; 181; 303; 310; BKC 1, 10, 11, 12, 13, 25; C-55; AS-5; AS-77",
+        "highway": "bus_stop",
+        "name": "Diamond Market BKC",
+        "public_transport": "platform",
+        "ref": "3943,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.864856,
+          19.0666809
+        ]
+      },
+      "id": "node/5506320552"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320553",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bharat Nagar",
+        "power_supply": "yes",
+        "public_transport": "platform",
+        "ref": "3858,",
+        "route_ref": "126,",
+        "shelter": "yes",
+        "socket:multi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8594941,
+          19.0617294
+        ]
+      },
+      "id": "node/5506320553"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320554",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Income Tax Office",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8547228,
+          19.0589931
+        ]
+      },
+      "id": "node/5506320554"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320777",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "HP Officers Apartments",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8578584,
+          19.0661365
+        ]
+      },
+      "id": "node/5506320777"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320965",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "U.T.I Regional Education Centre",
+        "public_transport": "platform",
+        "ref": "192"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8605843,
+          19.065943
+        ]
+      },
+      "id": "node/5506320965"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320966",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "description": "Route Nos. - BKC 1 (express), BKC 21 (0217)",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Laxmi Tower",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8643578,
+          19.0634617
+        ]
+      },
+      "id": "node/5506320966"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320972",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Tata Colony",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8578319,
+          19.0602846
+        ]
+      },
+      "id": "node/5506320972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506320974",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "MMRDA/Family Court",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.851465,
+          19.0560324
+        ]
+      },
+      "id": "node/5506320974"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506321248",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "description": "Route Nos. - BKC 1, BKC 1 (express), BKC 2, BKC 21 (0217)",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Bharat Diamond Bourse",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8655989,
+          19.0640299
+        ]
+      },
+      "id": "node/5506321248"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5506321250",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "ICICI/BKC Police Station Bus Stop",
+        "public_transport": "platform",
+        "ref": "62;181;303;310",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8613602,
+          19.064546
+        ]
+      },
+      "id": "node/5506321250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6286189612",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nehru Nagar Bldg No 24",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8800629,
+          19.0612876
+        ]
+      },
+      "id": "node/6286189612"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6286189613",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nehru Nagar Municipal School",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8814451,
+          19.0608092
+        ]
+      },
+      "id": "node/6286189613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6286223744",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khalsa College/Don Bosco School",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8570683,
+          19.0243843
+        ]
+      },
+      "id": "node/6286223744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6286272876",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Khodadad Circle",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8489133,
+          19.0190729
+        ]
+      },
+      "id": "node/6286272876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6286272880",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khodadad Circle",
+        "name:hi": "खोदादाद सर्कल",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8480762,
+          19.0185815
+        ]
+      },
+      "id": "node/6286272880"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6391188738",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Dadar Station (E)",
+        "network": "BEST",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "ref": "02239",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8444275,
+          19.0179878
+        ]
+      },
+      "id": "node/6391188738"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6391188739",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Dadar Station(E)",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "ref": "02238",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8443808,
+          19.0180011
+        ]
+      },
+      "id": "node/6391188739"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8042686585",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name:en": "Msrtc Bus Stop Chembur maitri park",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9063884,
+          19.0489792
+        ]
+      },
+      "id": "node/8042686585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739425786",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khodadad Circle",
+        "name:hi": "खोदादाद सर्कल",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8481933,
+          19.0186753
+        ]
+      },
+      "id": "node/9739425786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739425787",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khodadad Circle",
+        "name:hi": "खोदादाद सर्कल",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8471285,
+          19.0181554
+        ]
+      },
+      "id": "node/9739425787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478786",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim Koliwada",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8385776,
+          19.0463816
+        ]
+      },
+      "id": "node/9739478786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478787",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim Koliwada",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8383615,
+          19.0458942
+        ]
+      },
+      "id": "node/9739478787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478789",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8417225,
+          19.0392108
+        ]
+      },
+      "id": "node/9739478789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478790",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sitaladevi Temple",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8424383,
+          19.0351571
+        ]
+      },
+      "id": "node/9739478790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478791",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sitaladevi Temple",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.842204,
+          19.0357859
+        ]
+      },
+      "id": "node/9739478791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478792",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Citylight Cinema",
+        "name:en": "Citylight Cinema",
+        "name:hi": "सिटीलाइट सिनेमा",
+        "name:mr": "सिटीलाइट सिनेमा",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8418392,
+          19.0300936
+        ]
+      },
+      "id": "node/9739478792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478793",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "City Light Cinema",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8417051,
+          19.0303598
+        ]
+      },
+      "id": "node/9739478793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478795",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Ganesh Gadkari Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8408682,
+          19.0246622
+        ]
+      },
+      "id": "node/9739478795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739478796",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Ganesh Gadkari Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8406778,
+          19.0257044
+        ]
+      },
+      "id": "node/9739478796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950327",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kalanagar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8469019,
+          19.0531775
+        ]
+      },
+      "id": "node/9739950327"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950328",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ranade Road",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8383201,
+          19.022375
+        ]
+      },
+      "id": "node/9739950328"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950329",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ranade Road",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8386098,
+          19.0230621
+        ]
+      },
+      "id": "node/9739950329"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950365",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "St Teresa Convent School",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837722,
+          19.0747601
+        ]
+      },
+      "id": "node/9739950365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950366",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "St Teresa Convent School",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8375128,
+          19.0754952
+        ]
+      },
+      "id": "node/9739950366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950367",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khar Station (W)",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8374135,
+          19.0673934
+        ]
+      },
+      "id": "node/9739950367"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950368",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khar Station (W)",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837148,
+          19.0680234
+        ]
+      },
+      "id": "node/9739950368"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950386",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8420967,
+          19.0387601
+        ]
+      },
+      "id": "node/9739950386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950392",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Ganesh Gadkari Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8403345,
+          19.0246799
+        ]
+      },
+      "id": "node/9739950392"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950395",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Veer Kotwal Udyan",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8416622,
+          19.0207673
+        ]
+      },
+      "id": "node/9739950395"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950396",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Veer Kotwal Udyan",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8428826,
+          19.0213252
+        ]
+      },
+      "id": "node/9739950396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9739950397",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Veer Kotwal Udyan",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8424454,
+          19.0221163
+        ]
+      },
+      "id": "node/9739950397"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9741193217",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maratha Colony",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8465437,
+          19.0750073
+        ]
+      },
+      "id": "node/9741193217"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9741193218",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Cardinal Gracias School",
+        "name:en": "Cardinal Gracias School",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8469045,
+          19.0682274
+        ]
+      },
+      "id": "node/9741193218"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9741193219",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Cardinal Gracias School",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8464311,
+          19.0673148
+        ]
+      },
+      "id": "node/9741193219"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9741193220",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khedwadi",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8468576,
+          19.0607717
+        ]
+      },
+      "id": "node/9741193220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9741193221",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Khedwadi",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8463426,
+          19.0611976
+        ]
+      },
+      "id": "node/9741193221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9769880922",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Old Khar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8374028,
+          19.0637556
+        ]
+      },
+      "id": "node/9769880922"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788429253",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Old Khar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8372017,
+          19.0642094
+        ]
+      },
+      "id": "node/9788429253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462262",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Naik Nagar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8839472,
+          19.0624703
+        ]
+      },
+      "id": "node/9788462262"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462263",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nehru Nagar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8831962,
+          19.0622015
+        ]
+      },
+      "id": "node/9788462263"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462264",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Naik Nagar",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8852668,
+          19.0580642
+        ]
+      },
+      "id": "node/9788462264"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462265",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maratha Vigyan Parishad",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8790911,
+          19.053464
+        ]
+      },
+      "id": "node/9788462265"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462266",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Tata Colony Chunabhatti",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8740632,
+          19.052905
+        ]
+      },
+      "id": "node/9788462266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462267",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chunabhatti",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8674141,
+          19.0520886
+        ]
+      },
+      "id": "node/9788462267"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462268",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Central Labour Institute",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8659442,
+          19.0491984
+        ]
+      },
+      "id": "node/9788462268"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462269",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rani Laxmibai Chowk Sion",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8636214,
+          19.0417976
+        ]
+      },
+      "id": "node/9788462269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462270",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rani Laxmibai Chowk Sion",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8640237,
+          19.0434583
+        ]
+      },
+      "id": "node/9788462270"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462271",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Market Matunga",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8621328,
+          19.0397413
+        ]
+      },
+      "id": "node/9788462271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462272",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Jain Society",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8618538,
+          19.0399442
+        ]
+      },
+      "id": "node/9788462272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462273",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Market Matunga",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8600112,
+          19.0348858
+        ]
+      },
+      "id": "node/9788462273"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462274",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Market Matunga",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8592226,
+          19.0352459
+        ]
+      },
+      "id": "node/9788462274"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462275",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Lokmanya Tilak Hospital",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8599146,
+          19.0356769
+        ]
+      },
+      "id": "node/9788462275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462276",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Market Matunga",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8590161,
+          19.0325417
+        ]
+      },
+      "id": "node/9788462276"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462277",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Gandhi Market Matunga",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8587371,
+          19.0328675
+        ]
+      },
+      "id": "node/9788462277"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462278",
+        "alt_name": "King's Circle",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Maheshwari Udyan",
+        "name:hi": "महेश्वरी उद्यान",
+        "public_transport": "platform",
+        "route_ref": "9;67;165;169;A-164",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8547299,
+          19.0268364
+        ]
+      },
+      "id": "node/9788462278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462279",
+        "alt_name": "Kings Circle",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maheshwari Udyan",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8547943,
+          19.0260112
+        ]
+      },
+      "id": "node/9788462279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462280",
+        "alt_name": "Kings Circle",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Maheshwari Udyan",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8559074,
+          19.0277075
+        ]
+      },
+      "id": "node/9788462280"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462281",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khodadad Circle",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8529972,
+          19.0241348
+        ]
+      },
+      "id": "node/9788462281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462282",
+        "alt_name": "J.N. Verma Chowk",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kapole Niwas",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8530267,
+          19.0247991
+        ]
+      },
+      "id": "node/9788462282"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462283",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Khodadad Circle",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8503042,
+          19.0208434
+        ]
+      },
+      "id": "node/9788462283"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9788462284",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ruia College",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8501916,
+          19.0212187
+        ]
+      },
+      "id": "node/9788462284"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412249",
+        "bench": "yes",
+        "bus": "yes",
+        "check_date:bench": "2023-06-03",
+        "highway": "bus_stop",
+        "name": "Reserve Bank Of India (RBI) BKC",
+        "public_transport": "platform",
+        "ref": "3857,",
+        "route_ref": "126,",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8530618,
+          19.0579304
+        ]
+      },
+      "id": "node/10247412249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412250",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mohammad Estate",
+        "public_transport": "platform",
+        "ref": "3863,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8709304,
+          19.0738154
+        ]
+      },
+      "id": "node/10247412250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412251",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kapadia Nagar",
+        "public_transport": "platform",
+        "ref": "3864,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8724512,
+          19.0752596
+        ]
+      },
+      "id": "node/10247412251"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412252",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bharat Nagar",
+        "public_transport": "platform",
+        "ref": "3858,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8590797,
+          19.0617066
+        ]
+      },
+      "id": "node/10247412252"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412253",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sahakar Nagar",
+        "network": "Thane Muncipal Transport",
+        "operator": "Thane Muncipal Transport",
+        "public_transport": "platform",
+        "ref": "3865,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8943521,
+          19.0652812
+        ]
+      },
+      "id": "node/10247412253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412254",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Diamond Market BKC",
+        "public_transport": "platform",
+        "ref": "3860,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8647945,
+          19.0671304
+        ]
+      },
+      "id": "node/10247412254"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10247412255",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Family Court BKC",
+        "public_transport": "platform",
+        "ref": "3856,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8510093,
+          19.0560668
+        ]
+      },
+      "id": "node/10247412255"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10251478050",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mohammad Estate",
+        "public_transport": "platform",
+        "ref": "3940,",
+        "route_ref": "126,"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8712083,
+          19.0736576
+        ]
+      },
+      "id": "node/10251478050"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271288993",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8837486,
+          19.0542676
+        ]
+      },
+      "id": "node/10271288993"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314329",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.837581,
+          19.0198829
+        ]
+      },
+      "id": "node/10271314329"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314331",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8371311,
+          19.0194384
+        ]
+      },
+      "id": "node/10271314331"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314332",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8611395,
+          19.0377222
+        ]
+      },
+      "id": "node/10271314332"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314333",
+        "alt_name": "Plaza",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Veer Hutatma Bhai Kotwal Udyan",
+        "name:hi": "वीर हुतात्मा भाई कोतवाल उद्यान",
+        "public_transport": "platform",
+        "ref": "07360",
+        "route_ref": "35;88;110;151;164;A-171;C-305;A-357",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8420918,
+          19.020936
+        ]
+      },
+      "id": "node/10271314333"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314346",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8400833,
+          19.0196368
+        ]
+      },
+      "id": "node/10271314346"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314351",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8425102,
+          19.0209688
+        ]
+      },
+      "id": "node/10271314351"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314354",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.841057,
+          19.0201883
+        ]
+      },
+      "id": "node/10271314354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314357",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Highway Apartments",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8683474,
+          19.0481053
+        ]
+      },
+      "id": "node/10271314357"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314358",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8426659,
+          19.0209534
+        ]
+      },
+      "id": "node/10271314358"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10271314359",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8626239,
+          19.0404439
+        ]
+      },
+      "id": "node/10271314359"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10304641564",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chembur Fine Arts",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8967533,
+          19.0601854
+        ]
+      },
+      "id": "node/10304641564"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10304641567",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chembir Fine Arts",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8966899,
+          19.0601135
+        ]
+      },
+      "id": "node/10304641567"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10304641568",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8974816,
+          19.0609324
+        ]
+      },
+      "id": "node/10304641568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10695194595",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9086609,
+          19.0695981
+        ]
+      },
+      "id": "node/10695194595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10786762438",
+        "highway": "bus_stop",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8743538,
+          19.0345527
+        ]
+      },
+      "id": "node/10786762438"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10786762439",
+        "highway": "bus_stop",
+        "name": "Wadala Truck Terminal",
+        "ref": "26194",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8741878,
+          19.0345339
+        ]
+      },
+      "id": "node/10786762439"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11069678663",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Maratha Colony",
+        "name:en": "Maratha Colony",
+        "public_transport": "stop_position",
+        "shelter": "yes",
+        "waste_basket": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8469774,
+          19.0740032
+        ]
+      },
+      "id": "node/11069678663"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11069678664",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Maratha Colony",
+        "name:en": "Maratha Colony",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8470279,
+          19.0740021
+        ]
+      },
+      "id": "node/11069678664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11283018651",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kumbharwada",
+        "name:en": "Kumbharwada",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8916923,
+          19.0540047
+        ]
+      },
+      "id": "node/11283018651"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11283018656",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rani Lakshmi Chowk",
+        "name:en": "Rani Lakshmi Chowk",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8639539,
+          19.0449369
+        ]
+      },
+      "id": "node/11283018656"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11294890311",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sitaladevi Temple",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8422647,
+          19.036111
+        ]
+      },
+      "id": "node/11294890311"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11375281395",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Shitladevi Temple",
+        "name:en": "Shitladevi Temple",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8421398,
+          19.0336589
+        ]
+      },
+      "id": "node/11375281395"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11375281396",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Citylight Cinema",
+        "name:en": "Citylight Cinema",
+        "name:hi": "सिटीलाइट सिनेमा",
+        "name:mr": "सिटीलाइट सिनेमा",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8415944,
+          19.0297875
+        ]
+      },
+      "id": "node/11375281396"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11384605336",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Citylight Cinema",
+        "name:en": "Citylight Cinema",
+        "name:hi": "सिटीलाइट सिनेमा",
+        "name:mr": "सिटीलाइट सिनेमा",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8417593,
+          19.0297068
+        ]
+      },
+      "id": "node/11384605336"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11384605353",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Ganesh Gadkari Chowk",
+        "name:en": "Ram Ganesh Gadkari Chowk",
+        "name:mr": "राम गणेश गडकरी चौक",
+        "public_transport": "platform",
+        "short_name": "R. G. Gadkari Chowk",
+        "short_name:en": "R. G. Gadkari Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8378249,
+          19.024482
+        ]
+      },
+      "id": "node/11384605353"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11451995919",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Ram Ganesh Gadkari Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.840938,
+          19.0257599
+        ]
+      },
+      "id": "node/11451995919"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12760272407",
+        "alt_name": "King's Circle",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "realtime",
+        "highway": "bus_stop",
+        "name": "Maheshwari Udyan",
+        "name:hi": "महेश्वरी उद्यान",
+        "public_transport": "platform",
+        "ref": "32006",
+        "route_ref": "354;A-164;171;351;357;385;C-305",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8560752,
+          19.0269378
+        ]
+      },
+      "id": "node/12760272407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770190221",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.856311,
+          19.027566
+        ]
+      },
+      "id": "node/12770190221"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12770190223",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8562455,
+          19.0274897
+        ]
+      },
+      "id": "node/12770190223"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12788008141",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "name:en": "Mahim",
+        "name:hi": "माहीम",
+        "name:mr": "माहीम",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.841137,
+          19.0404874
+        ]
+      },
+      "id": "node/12788008141"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12788008144",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "name:en": "Mahim",
+        "name:hi": "माहीम",
+        "name:mr": "माहीम",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8412529,
+          19.0402201
+        ]
+      },
+      "id": "node/12788008144"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12788008145",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "name:en": "Mahim",
+        "name:hi": "माहीम",
+        "name:mr": "माहीम",
+        "operator": "BEST",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8412937,
+          19.0401041
+        ]
+      },
+      "id": "node/12788008145"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12805914590",
+        "bench": "yes",
+        "bus": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Kalanagar Bus Station",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8472128,
+          19.0533323
+        ]
+      },
+      "id": "node/12805914590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13063238675",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bandra Bus Station (W)",
+        "name:en": "Bandra Bus Station (W)",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8391858,
+          19.0541719
+        ]
+      },
+      "id": "node/13063238675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13231848262",
+        "bench": "no",
+        "bin": "separate",
+        "bus": "yes",
+        "fixme": "Do local survey to identify stop name (I missed noting down the name)",
+        "highway": "bus_stop",
+        "lit": "no",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8632538,
+          19.0644427
+        ]
+      },
+      "id": "node/13231848262"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13231848281",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "description": "Route Nos. - BKC 1, BKC 1 (express), BKC 2, BKC 21 (0217)",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Bharat Diamond Bourse",
+        "public_transport": "stop_position",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8654535,
+          19.0641193
+        ]
+      },
+      "id": "node/13231848281"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13235113777",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Mahim",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8417784,
+          19.0396495
+        ]
+      },
+      "id": "node/13235113777"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13306549801",
+        "highway": "bus_stop",
+        "name": "Metro Company"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8698103,
+          19.0737165
+        ]
+      },
+      "id": "node/13306549801"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13382893789",
+        "highway": "bus_stop",
+        "name": "somaiya collage bus stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9031986,
+          19.0749487
+        ]
+      },
+      "id": "node/13382893789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13388540776",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Khodadaar circle",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8484644,
+          19.0190278
+        ]
+      },
+      "id": "node/13388540776"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13388552782",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Khodadad Circle",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8487161,
+          19.0188084
+        ]
+      },
+      "id": "node/13388552782"
+    }
+  ]
+}

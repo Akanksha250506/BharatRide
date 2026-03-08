@@ -1,0 +1,2562 @@
+[
+  {
+    "BUS NUMBER": "9",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Nadkarni Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "10L",
+    "FROM (source)": "Hutatma Chowk",
+    "TO (destination)": "Ghatkopar Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "11 L",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "Bandra Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "12L",
+    "FROM (source)": "Swami.Dayanand S Chowk",
+    "TO (destination)": "Goregaon Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "14",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "Anik Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "15",
+    "FROM (source)": "World Trade Center",
+    "TO (destination)": "Pratiksha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "16L",
+    "FROM (source)": "Electric House",
+    "TO (destination)": "Kannamwar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "16L",
+    "FROM (source)": "M.P.Chowk (Mazgaon)",
+    "TO (destination)": "Kannamwar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "17",
+    "FROM (source)": "Rani Laxmibai Chowk.",
+    "TO (destination)": "Somaiyya Hospital",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "18",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Pratiksha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "19L",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Shivaji Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "20L",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "B.A.R.C",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "21L",
+    "FROM (source)": "R.C.Church",
+    "TO (destination)": "Trombay",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "22L",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Marol Maroshi",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "23L",
+    "FROM (source)": "N.C.P.A.",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "24L",
+    "FROM (source)": "N.C.P.A.",
+    "TO (destination)": "Ghatkopar Station .(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "25L",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "Vihar Lake",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "26",
+    "FROM (source)": "Rani Lakshmibai Chowk",
+    "TO (destination)": "Bhandup Village(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "27",
+    "FROM (source)": "Worli Depot",
+    "TO (destination)": "Vaishali Nagar(Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "28",
+    "FROM (source)": "Swami Dayanand Saraswati Chowk.",
+    "TO (destination)": "J.V.P.D",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "29",
+    "FROM (source)": "Wadala Depot",
+    "TO (destination)": "Vaishali Nagar(Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "30L",
+    "FROM (source)": "Mumbai Central Depot",
+    "TO (destination)": "Thane Flyover Bridge",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "31L",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Seven Bunglows",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "32",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "J.V.P.D",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "33",
+    "FROM (source)": "Pt. Paluskar Chowk.",
+    "TO (destination)": "Goregaon Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "34",
+    "FROM (source)": "Pt.Thakeray Udyan",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "35",
+    "FROM (source)": "Com.P.K.Khurana Chowk",
+    "TO (destination)": "Marol Maroshi",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "36",
+    "FROM (source)": "J.M.Mehta Marg",
+    "TO (destination)": "Mahim Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "37",
+    "FROM (source)": "J.M.Mehta Marg",
+    "TO (destination)": "Kurla Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "38",
+    "FROM (source)": "Hutatma Chowk",
+    "TO (destination)": "Goregaon Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "39",
+    "FROM (source)": "J.M.Mehta Marg",
+    "TO (destination)": "Seepz",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "40L",
+    "FROM (source)": "Wadala Depot",
+    "TO (destination)": "Borivili Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "40L",
+    "FROM (source)": "Pt.Thakeray Udyan",
+    "TO (destination)": "Dahisar Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "41",
+    "FROM (source)": "Ferry Wharf",
+    "TO (destination)": "Pt. Paluskar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "42",
+    "FROM (source)": "Ferry Wharf",
+    "TO (destination)": "Com.P.K.Khurana Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "43",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Maheshwari Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "44",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "45",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Nadkarni Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "46",
+    "FROM (source)": "Ferry Wharf",
+    "TO (destination)": "Machhimar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "47",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "balunath",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "48",
+    "FROM (source)": "Ferry Wharf",
+    "TO (destination)": "Vasantrao Naik Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "49",
+    "FROM (source)": "Sw. Dayanand Saraswati Chowk.",
+    "TO (destination)": "Nadkarni Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "50",
+    "FROM (source)": "Ferry Wharf",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "52",
+    "FROM (source)": "Shri.Yeshwantrao Chowk.",
+    "TO (destination)": "Machhimar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "54",
+    "FROM (source)": "Saibaba Marg Parel",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "55",
+    "FROM (source)": "Worli Village",
+    "TO (destination)": "Saibaba Road Parel",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "56",
+    "FROM (source)": "Worli Village",
+    "TO (destination)": "Versova",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "57",
+    "FROM (source)": "Balunath",
+    "TO (destination)": "Pundit Thakeray Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "59",
+    "FROM (source)": "N.C.P.A",
+    "TO (destination)": "Anushakti Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "60",
+    "FROM (source)": "Kurla Station (East)",
+    "TO (destination)": "Truck Terminal Wadala",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "61",
+    "FROM (source)": "N.C.P.A",
+    "TO (destination)": "Machhimar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "62",
+    "FROM (source)": "Hutatma Chowk",
+    "TO (destination)": "Kurla Station(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "63",
+    "FROM (source)": "J.M.Mehta Marg",
+    "TO (destination)": "Chunabhatti",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "64",
+    "FROM (source)": "Babulnath",
+    "TO (destination)": "Maheshwari Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "65",
+    "FROM (source)": "Dr S.P.Mukherjee Chowk.",
+    "TO (destination)": "Anik Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "65L",
+    "FROM (source)": "Dr S.P.Mukherjee Chowk.",
+    "TO (destination)": "Anik Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "66",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "Chunabatti",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "66L",
+    "FROM (source)": "Sm. Dayanand Chowk.",
+    "TO (destination)": "Kala Killa Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "67",
+    "FROM (source)": "Walkeshwar",
+    "TO (destination)": "Antop Hill",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "68",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "Wadala Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "69",
+    "FROM (source)": "Dr S.P.Mukherjee Chowk",
+    "TO (destination)": "Pt.Thakeray Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "70",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Bandra Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "71",
+    "FROM (source)": "Dr S.P.Mukherjee Chowk",
+    "TO (destination)": "Ram.G.Gadkari Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "72 & 73",
+    "FROM (source)": "Kala Killa Depot",
+    "TO (destination)": "Pt.Paluskar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "74",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "Mahim Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "75",
+    "FROM (source)": "Chira Bazzar",
+    "TO (destination)": "Balunath",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "76",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Tata Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "79",
+    "FROM (source)": "Ram G.Gadkari Chowk",
+    "TO (destination)": "Pt. Thakeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "80L",
+    "FROM (source)": "Kamala Nehru Park",
+    "TO (destination)": "J.V.P.D",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "81L",
+    "FROM (source)": "N.C.P.A",
+    "TO (destination)": "Shastri Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "81E",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Daulat Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "82",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Worli village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "83",
+    "FROM (source)": "Colaba",
+    "TO (destination)": "Santacruz Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "84L",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "Oshwara Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "84L",
+    "FROM (source)": "Pt.Paluskar Chowk.",
+    "TO (destination)": "Juhu Chowpatty",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "85",
+    "FROM (source)": "World Trade Centre",
+    "TO (destination)": "Kurla Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "86",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "Bandra Reclamation Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "87L",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Bandra Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "88",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Anik Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "89",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "90L",
+    "FROM (source)": "Worli Trade Centre",
+    "TO (destination)": "Anushakti Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "91L",
+    "FROM (source)": "Mumbai Central Depot",
+    "TO (destination)": "Kurla Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "92L",
+    "FROM (source)": "World Trade Centre",
+    "TO (destination)": "Deonar Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "93L",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Deonar Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "100",
+    "FROM (source)": "Colaba Bus Station .",
+    "TO (destination)": "Santacruz Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "101",
+    "FROM (source)": "Dr. S. P. Mukherjee Chowk",
+    "TO (destination)": "Walkeshwar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "102",
+    "FROM (source)": "Kamala Nehru Park",
+    "TO (destination)": "Mahatma Phule Market",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "103",
+    "FROM (source)": "R.C. Church",
+    "TO (destination)": "Walkeshwar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "104",
+    "FROM (source)": "J. M. Mehta Marg",
+    "TO (destination)": "Vijay Vallab Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "105",
+    "FROM (source)": "Kamla Nehru park",
+    "TO (destination)": "Vijay Vallab Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "106",
+    "FROM (source)": "R.C.Church",
+    "TO (destination)": "Kamla Nehru park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "107",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Kamla Nehru park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "108",
+    "FROM (source)": "Nagar Chowk",
+    "TO (destination)": "Kamla Nehru park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "110",
+    "FROM (source)": "Com. P. K. Khurana Chowk",
+    "TO (destination)": "Sangam Nagar, Wadala",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "112",
+    "FROM (source)": "Sangam Nagar, Wadala",
+    "TO (destination)": "Santacruz (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "121",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "J.M.Mehta Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "122",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "J.M.Mehta Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "123",
+    "FROM (source)": "R.C. Church",
+    "TO (destination)": "Vasantrao Naik Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "124",
+    "FROM (source)": "Colaba Bus Station .",
+    "TO (destination)": "Worli Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "125",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "126",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Jijamata Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "127",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Pt. Paluskar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "130,132 & 133",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Vasantrao Naik Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "134",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Pr. Thakeray Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "135",
+    "FROM (source)": "Ferry Warf",
+    "TO (destination)": "J.M.Mehta Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "136",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "M.Phule Market",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "137",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "Nadkarni Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "138",
+    "FROM (source)": "Backbay Depot",
+    "TO (destination)": "Nagar Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "151",
+    "FROM (source)": "J.M.Mehta Marg",
+    "TO (destination)": "Maheshwari Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "152",
+    "FROM (source)": "M.Pratap Chowk",
+    "TO (destination)": "J.M.Mehta Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "153 & 154",
+    "FROM (source)": "Byculla Station (West)",
+    "TO (destination)": "Nehru Planetorium",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "155",
+    "FROM (source)": "Grantroad Station (West)",
+    "TO (destination)": "Khamballa Hill",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "156",
+    "FROM (source)": "Grantroad Station (West)",
+    "TO (destination)": "J.M.Mehta Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "160",
+    "FROM (source)": "Plaza (Dadar West)",
+    "TO (destination)": "Bandra Station .(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "161",
+    "FROM (source)": "P.Kurene Chowk",
+    "TO (destination)": "Worli Seaface",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "162",
+    "FROM (source)": "Pr. Thakeray Udyan",
+    "TO (destination)": "Worli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "164",
+    "FROM (source)": "Byculla Station (West)",
+    "TO (destination)": "Rani Lakshmi Chowk.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "165",
+    "FROM (source)": "Kasturba Gandhi Chowk",
+    "TO (destination)": "Dharavi Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "166",
+    "FROM (source)": "Vasantrao Naik Chowk",
+    "TO (destination)": "Antop Hill",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "167",
+    "FROM (source)": "Rani lakshmi Chowk",
+    "TO (destination)": "Dadar Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "168",
+    "FROM (source)": "Tata Oil Mills",
+    "TO (destination)": "Dayaneshwar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "169",
+    "FROM (source)": "Worli Village",
+    "TO (destination)": "Pratiksha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "170",
+    "FROM (source)": "Ambika Mill",
+    "TO (destination)": "Antop Hill",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "171",
+    "FROM (source)": "Worli Dairy",
+    "TO (destination)": "Antop Hill",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "172",
+    "FROM (source)": "Ambika Nagar",
+    "TO (destination)": "Partiksha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "180",
+    "FROM (source)": "Antop Hill",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "184",
+    "FROM (source)": "Aagarkar Chowk",
+    "TO (destination)": "Vihar Lake",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "185",
+    "FROM (source)": "Kannamvar Nagar-2",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "186",
+    "FROM (source)": "Aagarkar Chowk",
+    "TO (destination)": "Filter Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "188L",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Kanheri Caves",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "200",
+    "FROM (source)": "Jijamata Udyan",
+    "TO (destination)": "Seven Bunglows",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "201",
+    "FROM (source)": "Pr. Thakeray Udyan",
+    "TO (destination)": "Goregaon Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "201E",
+    "FROM (source)": "Goregaon Bus Station .",
+    "TO (destination)": "Ram Mandir",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "202L",
+    "FROM (source)": "Mahim Bus Station .",
+    "TO (destination)": "Dahisar Bridge",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "202",
+    "FROM (source)": "Mahim Bus Station .",
+    "TO (destination)": "Dahisar Bridge(Night)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "203",
+    "FROM (source)": "Juhu Beach",
+    "TO (destination)": "Dahisar Bridge",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "204",
+    "FROM (source)": "Goregaon Depot",
+    "TO (destination)": "Borivili Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "205",
+    "FROM (source)": "Goregaon Depot",
+    "TO (destination)": "Gomant Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "206",
+    "FROM (source)": "Kandivli Station .(West)",
+    "TO (destination)": "I.C.Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "207",
+    "FROM (source)": "Malwani Depot",
+    "TO (destination)": "Dahisar Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "209",
+    "FROM (source)": "Borivili Station (East)",
+    "TO (destination)": "Anand Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "210L",
+    "FROM (source)": "Yari Marg",
+    "TO (destination)": "Dahisar Bridge",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "210E",
+    "FROM (source)": "Father Agnel's Ashram",
+    "TO (destination)": "Borivili Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "211",
+    "FROM (source)": "Father Agnel Ashram",
+    "TO (destination)": "Chuim Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "212",
+    "FROM (source)": "Pr.Thakeray Udyan",
+    "TO (destination)": "Bandra Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "214",
+    "FROM (source)": "Mount Merry Steps",
+    "TO (destination)": "Chuim Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "215",
+    "FROM (source)": "Bandra Reclamation. Station",
+    "TO (destination)": "Tata Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "216",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Bandra Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "219",
+    "FROM (source)": "Bandra Reclamation Station .",
+    "TO (destination)": "Khar Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "220",
+    "FROM (source)": "Bandra Station (West)",
+    "TO (destination)": "Khar Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "221",
+    "FROM (source)": "Mount Merry Steps",
+    "TO (destination)": "Khar Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "222",
+    "FROM (source)": "Bandra Bus Station .",
+    "TO (destination)": "Yari Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "224L",
+    "FROM (source)": "Shastri Nagar, Santacruz",
+    "TO (destination)": "Shanti Ashram",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "225",
+    "FROM (source)": "Mahim Bus Station .",
+    "TO (destination)": "Dahisar Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "226",
+    "FROM (source)": "Asalpha Gaon",
+    "TO (destination)": "Pr Thakeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "227",
+    "FROM (source)": "Charcop Bus Station .",
+    "TO (destination)": "Sector No. 6",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "230",
+    "FROM (source)": "Juhu Vile-parle Bus Station .",
+    "TO (destination)": "Juhu Beach",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "231",
+    "FROM (source)": "Santacruz Station .(West)",
+    "TO (destination)": "Juhu Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "231E",
+    "FROM (source)": "Santacruz Station .(West)",
+    "TO (destination)": "Daulat Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "232",
+    "FROM (source)": "Seven Bunglow Station .",
+    "TO (destination)": "Vile-Parle Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "233L",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Seven Bunglow Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "234",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Samarth Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "235",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Shanti Van",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "236",
+    "FROM (source)": "Seven Bunglows",
+    "TO (destination)": "Ambovili",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "238",
+    "FROM (source)": "Borivili Bus Station (East)",
+    "TO (destination)": "Dahisar Bridge",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "239",
+    "FROM (source)": "Borivili Bus Station (East)",
+    "TO (destination)": "Rushi Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "240",
+    "FROM (source)": "Shanti Ashram",
+    "TO (destination)": "Rushi Complex Textan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "241L",
+    "FROM (source)": "Wadala Depot",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "242",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Millat Magar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "243",
+    "FROM (source)": "Malad Station .(West)",
+    "TO (destination)": "Jankalayan Bhavan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "244",
+    "FROM (source)": "Borivli Bus Station (West)",
+    "TO (destination)": "Pr Thakeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "245",
+    "FROM (source)": "Borivli Bus Station (West)",
+    "TO (destination)": "Chikuwadi",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "246",
+    "FROM (source)": "Kandivli Station (West)",
+    "TO (destination)": "Borivli Bus Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "247",
+    "FROM (source)": "Gaikwad Nagar",
+    "TO (destination)": "Pr Thakeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "248",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Ramesh Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "249",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Seven Bunglows Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "250",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Yari Road Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "251",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Versova",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "252",
+    "FROM (source)": "Juhu Vile-Parle Bus Station .",
+    "TO (destination)": "Yari Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "253",
+    "FROM (source)": "Juhu Vile-Parle Bus Station .",
+    "TO (destination)": "Goregaon Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "254",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Vera Desai Road Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "255L",
+    "FROM (source)": "Prabodhan Thakeray Udyan",
+    "TO (destination)": "Versova",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "256",
+    "FROM (source)": "Juhu Vile-Parle Bus Station .",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "258",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Juhu Vile-Parle Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "259",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Gorai Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "260",
+    "FROM (source)": "Goregaon depot",
+    "TO (destination)": "Goregaon Station . (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "261",
+    "FROM (source)": "Jogeshwari Station (West)",
+    "TO (destination)": "Goregaon Station . (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "262",
+    "FROM (source)": "Goregaon Bus Station . (West)",
+    "TO (destination)": "Chincholi Bunder",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "263",
+    "FROM (source)": "Goregaon Bus Station . (West)",
+    "TO (destination)": "Ayyappa Mandir",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "264",
+    "FROM (source)": "Sat Bhakti Mandir",
+    "TO (destination)": "Samarth Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "265",
+    "FROM (source)": "Jogeshwari Station (West)",
+    "TO (destination)": "Millat Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "266",
+    "FROM (source)": "Andheri Station (West)",
+    "TO (destination)": "Sw. Samarth Nagar Extn.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "267",
+    "FROM (source)": "Terminal Bldg",
+    "TO (destination)": "Santosh Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "268",
+    "FROM (source)": "Kandivali Station (West)",
+    "TO (destination)": "Charcop Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "269",
+    "FROM (source)": "Matt Jetty",
+    "TO (destination)": "Borivili Bus Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "270",
+    "FROM (source)": "M.H.B Colony",
+    "TO (destination)": "I.C.Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "271",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Matt Jetty",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "272",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Marvey",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "273",
+    "FROM (source)": "Sainath Marg",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "274",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Kachpada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "275",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Evershine Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "276",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Ratnam Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "",
+    "FROM (source)": "Colaba Bus Station",
+    "TO (destination)": "Nadkarni Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "278",
+    "FROM (source)": "Shanti Ashram",
+    "TO (destination)": "Borivli Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "279",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Pr Thakeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "280",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Dattani Gram",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "281",
+    "FROM (source)": "Pushpa Park",
+    "TO (destination)": "Kandivili Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "282",
+    "FROM (source)": "Kandivili Station (East)",
+    "TO (destination)": "Damu Nagar Ext",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "282E",
+    "FROM (source)": "Kandivili Station (East)",
+    "TO (destination)": "Alika Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "283",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Santosh Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "284",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Satya Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "285",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Mahavir Nagar Ext.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "286",
+    "FROM (source)": "Kandivili Station (West)",
+    "TO (destination)": "Charcop Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "287",
+    "FROM (source)": "Kandivili Station (East)",
+    "TO (destination)": "Borivili Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "288",
+    "FROM (source)": "Kandivili Station (East)",
+    "TO (destination)": "Lokhandwala Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "289",
+    "FROM (source)": "N.H.P colony",
+    "TO (destination)": "Borivli Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "290",
+    "FROM (source)": "Borivli Bus Station (West)",
+    "TO (destination)": "Yodi Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "291",
+    "FROM (source)": "Borivli Station . (East)",
+    "TO (destination)": "Dahisar Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "293",
+    "FROM (source)": "Borivli Station . (East)",
+    "TO (destination)": "Nensey Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "294",
+    "FROM (source)": "Borivli Bus Station (West)",
+    "TO (destination)": "Gorai Creek",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "295",
+    "FROM (source)": "Shanti Ashram",
+    "TO (destination)": "Shimpoli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "296",
+    "FROM (source)": "Satya Nagar",
+    "TO (destination)": "Borivli Bus Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "297",
+    "FROM (source)": "M.H.B. Colony",
+    "TO (destination)": "Borivli Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "298",
+    "FROM (source)": "Tata Receiving Station",
+    "TO (destination)": "Borivli Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "299",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Kajupada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "300",
+    "FROM (source)": "Kandivli Bus Station (East)",
+    "TO (destination)": "Thakur Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "301",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Rawal Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "302",
+    "FROM (source)": "Rani Laxmi Chowk",
+    "TO (destination)": "M.P.Chowk (Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "303",
+    "FROM (source)": "Pratiksha Nagar",
+    "TO (destination)": "Mulund Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "304L",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Vaishali Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "305L",
+    "FROM (source)": "Vasant Roa Naik Chowk",
+    "TO (destination)": "M.P.Chowk (Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "306L",
+    "FROM (source)": "Santacruz Station (East)",
+    "TO (destination)": "Mulund Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "307",
+    "FROM (source)": "Vaishali Nagar",
+    "TO (destination)": "SEEPZ",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "308",
+    "FROM (source)": "Vidya Vihar Station (West)",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "309L",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Gorai Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "310",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Bandra Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "311",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Santacruz Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "312",
+    "FROM (source)": "Pr. Thackeray Udyan",
+    "TO (destination)": "SEEPZ",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "313",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Santacruz Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "314 & 315",
+    "FROM (source)": "Govt Colony (B.-E)",
+    "TO (destination)": "Rani Laxmi Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "316",
+    "FROM (source)": "Bandra Colony",
+    "TO (destination)": "Bandra Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "317",
+    "FROM (source)": "Bandra Station (East)",
+    "TO (destination)": "Tata Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "318",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Santacruz Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "319",
+    "FROM (source)": "Aagarkar Chowk",
+    "TO (destination)": "Chandivli Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "320",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Filter Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "321",
+    "FROM (source)": "Ambika Mill",
+    "TO (destination)": "Asalpha Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "322",
+    "FROM (source)": "Vidya Vihar Station (West)",
+    "TO (destination)": "Mahant Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "323",
+    "FROM (source)": "Vidya Vihar Station (West)",
+    "TO (destination)": "Vihar Lake",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "324",
+    "FROM (source)": "Com. Kurne Chowk",
+    "TO (destination)": "Vidya Vihar Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "325",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Asalpha Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "326",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Subhash Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "327",
+    "FROM (source)": "Kala Killa Depot",
+    "TO (destination)": "Kurla Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "328",
+    "FROM (source)": "Marol Maroshi",
+    "TO (destination)": "Bus Station Versova",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "329",
+    "FROM (source)": "Subhash Nagar",
+    "TO (destination)": "Agarkar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "330L",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Versova",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "331",
+    "FROM (source)": "Sahar Cargo",
+    "TO (destination)": "Marol Maroshi Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "332",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Agarkar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "333",
+    "FROM (source)": "New Quarters",
+    "TO (destination)": "Mahakali Caves",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "333E",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Charat Singh Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "334",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Marol Maroshi Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "335",
+    "FROM (source)": "Mahakali Caves",
+    "TO (destination)": "Tarun Bharat Society",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "336",
+    "FROM (source)": "Seepz",
+    "TO (destination)": "Ghatkopar Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "337",
+    "FROM (source)": "Sahar Cargo",
+    "TO (destination)": "Vikroli",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "338",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "New Airport",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "339",
+    "FROM (source)": "Majas Depot",
+    "TO (destination)": "Juhu Chowpatti",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "340",
+    "FROM (source)": "Asalpha Village",
+    "TO (destination)": "Agarkar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "341L",
+    "FROM (source)": "Antop Hill",
+    "TO (destination)": "Dindoshi Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "342",
+    "FROM (source)": "Goregaon Station (East)",
+    "TO (destination)": "New Zealand Hostel",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "343",
+    "FROM (source)": "Goregaon Station (East)",
+    "TO (destination)": "Film City",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "344",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Kandivli Lokhandvala",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "345",
+    "FROM (source)": "Santosh Nagar",
+    "TO (destination)": "Pr Thackeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "346L",
+    "FROM (source)": "M.P. Chowk",
+    "TO (destination)": "Dindoshi Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "347",
+    "FROM (source)": "Goregaon Station (East)",
+    "TO (destination)": "Gokul Dham",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "348L",
+    "FROM (source)": "Anik Depot",
+    "TO (destination)": "Dahisar Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "349",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "350",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Kurla Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "351",
+    "FROM (source)": "M'bai Central Depot",
+    "TO (destination)": "B.A.R.C.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "352",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Rani Laxmi Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "352L",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Seven Bunglows",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "353",
+    "FROM (source)": "Wadala Depot",
+    "TO (destination)": "Tagore Nagar No-5",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "354",
+    "FROM (source)": "Ram G.Gadkari Chowk",
+    "TO (destination)": "Kannamwar Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "355",
+    "FROM (source)": "Worli Depot",
+    "TO (destination)": "Trombay",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "356L",
+    "FROM (source)": "B.A.R.C.",
+    "TO (destination)": "Shastri Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "357",
+    "FROM (source)": "M'bai Central Depot",
+    "TO (destination)": "Shivaji Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "358L",
+    "FROM (source)": "Deonar Depot",
+    "TO (destination)": "Poisar Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "359L",
+    "FROM (source)": "Ghatkopar Station .(East)",
+    "TO (destination)": "Malwani Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "360",
+    "FROM (source)": "Govandi Bus Station .",
+    "TO (destination)": "Kurla Station .(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "361",
+    "FROM (source)": "Mahul Village",
+    "TO (destination)": "Kurla Station .(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "362",
+    "FROM (source)": "Dr Ambedkar Udyan",
+    "TO (destination)": "Kurla Station .(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "363",
+    "FROM (source)": "Com. P. K. Kurne Chowk",
+    "TO (destination)": "Mahul Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "364",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Mahul Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "365",
+    "FROM (source)": "Kurla Station (East)",
+    "TO (destination)": "Sahar Cargo",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "366",
+    "FROM (source)": "Neelam Nagar",
+    "TO (destination)": "Mulund Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "367",
+    "FROM (source)": "Gadkari Quarry",
+    "TO (destination)": "Kurla Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "368L",
+    "FROM (source)": "Pr Thackeray Udyan",
+    "TO (destination)": "Gawanpada Mulund(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "369",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Mankhurd Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "370",
+    "FROM (source)": "Mulund Bus Station (East)",
+    "TO (destination)": "Mithagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "371",
+    "FROM (source)": "B.A.R.C.(North Gate)",
+    "TO (destination)": "Bandra Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "372",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Dr Ambedkar Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "372(2)",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Govandi Station Road",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "373L",
+    "FROM (source)": "Bandra Station (West)",
+    "TO (destination)": "Gawanpada Mulund(East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "374L",
+    "FROM (source)": "Anushakti Nagar",
+    "TO (destination)": "Goregaon Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "375L",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Bandra Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "376",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Mahim Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "377",
+    "FROM (source)": "Govandi Bus Station",
+    "TO (destination)": "Bandra Reclamation",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "378",
+    "FROM (source)": "Marol Maroshi Bus Station .",
+    "TO (destination)": "Juhu Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "379",
+    "FROM (source)": "Shivaji Nagar",
+    "TO (destination)": "Ghatkopar Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "380",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Amrut Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "381",
+    "FROM (source)": "B.A.R.C.",
+    "TO (destination)": "Ghatkopar Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "382L",
+    "FROM (source)": "Anushakti Nagar",
+    "TO (destination)": "Mahim Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "383",
+    "FROM (source)": "Gadkari Quarry",
+    "TO (destination)": "Govandi Bus Station .",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "384",
+    "FROM (source)": "Ghatkopar Bus Station",
+    "TO (destination)": "Bandra Station .(West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "384E",
+    "FROM (source)": "Ghatkopar Bus Station",
+    "TO (destination)": "Juhu Chowpatty",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "385",
+    "FROM (source)": "M'bai Central Depot",
+    "TO (destination)": "Ghatkopar Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "386",
+    "FROM (source)": "Kurla Station (East)",
+    "TO (destination)": "Kurla Terminus",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "387",
+    "FROM (source)": "Ghatkopar B. Station (West)",
+    "TO (destination)": "Park Site Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "388L",
+    "FROM (source)": "Kannamwar Nagar-2",
+    "TO (destination)": "Gorai Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "389",
+    "FROM (source)": "Ghatkopar Station (West)",
+    "TO (destination)": "Barve Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "390",
+    "FROM (source)": "Ghatkopar B. Station",
+    "TO (destination)": "Barve Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "391",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Bhandup Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "392",
+    "FROM (source)": "Ghatkopar Station (West)",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "393",
+    "FROM (source)": "Bhandup Station",
+    "TO (destination)": "Konkan Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "394",
+    "FROM (source)": "Vikroli (East)",
+    "TO (destination)": "Kannamwar Nagar 2",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "395",
+    "FROM (source)": "Khindipada",
+    "TO (destination)": "M.P. Chowk(Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "396L",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Mahant Road",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "397",
+    "FROM (source)": "Vikroli Station (East)",
+    "TO (destination)": "Kannamwar Nagar (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "398L",
+    "FROM (source)": "M.P. Chowk(Mulund)",
+    "TO (destination)": "Borivli Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "399L",
+    "FROM (source)": "Trombay",
+    "TO (destination)": "Teen Hath Naka",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "400L",
+    "FROM (source)": "Anik Depot",
+    "TO (destination)": "Dahisar Bus Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "401",
+    "FROM (source)": "Ghatkopar Station (East)",
+    "TO (destination)": "Railway. Police Quarters",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "402",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Vaishali Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "404",
+    "FROM (source)": "Ghatkopar Station (East)",
+    "TO (destination)": "Garodia Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "407",
+    "FROM (source)": "Bhandup Station Marg",
+    "TO (destination)": "Tulshetpada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "408",
+    "FROM (source)": "Rani Laxmi Chowk",
+    "TO (destination)": "Khindipada Bhandup",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "408E",
+    "FROM (source)": "Mahim Bus Station",
+    "TO (destination)": "Khindipada Bhandup",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "409L",
+    "FROM (source)": "M.P. Chowk (Mulund)",
+    "TO (destination)": "Marol Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "410",
+    "FROM (source)": "Amrut Nagar",
+    "TO (destination)": "Mahakali Caves",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "411",
+    "FROM (source)": "Rani Laxmi Chowk",
+    "TO (destination)": "Mhada Chandivli",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "411E",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Mhada Chandivli",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "412",
+    "FROM (source)": "M.P. Chowk Mulund",
+    "TO (destination)": "Bhandup Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "413",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Mulund Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "414",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Jai Shastri Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "415",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Seepz",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "416",
+    "FROM (source)": "Amrut Nagar",
+    "TO (destination)": "Ghatkopar Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "417",
+    "FROM (source)": "Park Site Colony",
+    "TO (destination)": "Surya Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "418",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Tilak Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "419",
+    "FROM (source)": "Amrut Nagar",
+    "TO (destination)": "Ghatkopar Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "421",
+    "FROM (source)": "Ghatkopar Station",
+    "TO (destination)": "Ramji Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "422",
+    "FROM (source)": "M.P. Chowk (Mulund)",
+    "TO (destination)": "Bandra (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "424",
+    "FROM (source)": "M.P. Chowk (Mulund)",
+    "TO (destination)": "Goregoan Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "425L",
+    "FROM (source)": "M.P. Chowk (Mulund)",
+    "TO (destination)": "Seven Bunglows",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "425E",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Yari Road",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "430",
+    "FROM (source)": "Mahul Village",
+    "TO (destination)": "Ghatkopar Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "431",
+    "FROM (source)": "Kurla Station (East)",
+    "TO (destination)": "B.A.R.C.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "435",
+    "FROM (source)": "Podar Park Malad (East)",
+    "TO (destination)": "Raheja Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "436",
+    "FROM (source)": "Podar Park Malad (East)",
+    "TO (destination)": "Raheja Complex",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "441",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Sarvodaya Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "442",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Majas Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "443",
+    "FROM (source)": "Agarkar Chowk",
+    "TO (destination)": "Bamandaya Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "445L",
+    "FROM (source)": "Bhandup Village (East)",
+    "TO (destination)": "Aggarkar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "446",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Bamandaya Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "448L",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Anik Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "451",
+    "FROM (source)": "Goregoan (East)",
+    "TO (destination)": "Pimpri Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "452",
+    "FROM (source)": "Unit No. 7",
+    "TO (destination)": "Veet Bhatti",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "459L",
+    "FROM (source)": "Malavani Depot",
+    "TO (destination)": "Ghatkopar Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "460L",
+    "FROM (source)": "Mulund Station (West)",
+    "TO (destination)": "Gorai Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "461L",
+    "FROM (source)": "M.P. Chowk (Mulund)",
+    "TO (destination)": "Pr Thackeray Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "462",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Vaishali Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "488L",
+    "FROM (source)": "Ghatkopar Depot",
+    "TO (destination)": "Gorai Depot",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "496L",
+    "FROM (source)": "M.P.Chowk (Mulund)",
+    "TO (destination)": "Agarkar Chowk",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "1 - Super Fast",
+    "FROM (source)": "World Trade Centre",
+    "TO (destination)": "Mira Road Railway Station",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "2 - Super fast",
+    "FROM (source)": "Mantralaya",
+    "TO (destination)": "Swami Samarth Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "3 - Super Fast",
+    "FROM (source)": "N.C.P.A.",
+    "TO (destination)": "Gavanpada (Mulund)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "4 - Super Fast",
+    "FROM (source)": "Ballard Pier",
+    "TO (destination)": "Yari Road",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "CBD2",
+    "FROM (source)": "Nagar Chowk",
+    "TO (destination)": "N.C.P.A.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "1 Special",
+    "FROM (source)": "N.Chowk(Bhatai Baug)",
+    "TO (destination)": "N.C.P.A.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "2 Special",
+    "FROM (source)": "N.Chowk(Bhatai Baug)",
+    "TO (destination)": "World Trade Centre",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "3 Special",
+    "FROM (source)": "Colaba",
+    "TO (destination)": "M.Phule Market",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "4 Special",
+    "FROM (source)": "N.Chowk(Bhatai Baug)",
+    "TO (destination)": "Free Press House",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "6 Special",
+    "FROM (source)": "Ahilyabai Holkar Chowk",
+    "TO (destination)": "Colaba",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "7 Special",
+    "FROM (source)": "Ahilyabai Holkar Chowk",
+    "TO (destination)": "Ballard Pier",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "8 Special",
+    "FROM (source)": "Ahilyabai Holkar Chowk",
+    "TO (destination)": "World Trade Centre",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "9 Special",
+    "FROM (source)": "Ahilyabai Holkar Chowk",
+    "TO (destination)": "N.C.P.A.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "L1",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Mulund Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "L2",
+    "FROM (source)": "Mira Road Railway Station (East)",
+    "TO (destination)": "World Trade Centre (WTC)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "L3",
+    "FROM (source)": "Yari Road",
+    "TO (destination)": "N.C.P.A.",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "Special Asiatic",
+    "FROM (source)": "Navy Nagar",
+    "TO (destination)": "Maitri Park",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "Special Asiatic",
+    "FROM (source)": "Afghan Church",
+    "TO (destination)": "Maheshwari Udyan",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "Special Asiatic",
+    "FROM (source)": "Bandra Reclamation",
+    "TO (destination)": "Gawanpada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "601L",
+    "FROM (source)": "Malad Station (East)",
+    "TO (destination)": "Kurar Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "602L",
+    "FROM (source)": "Satbhakti Mandir",
+    "TO (destination)": "Mhada Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "603L",
+    "FROM (source)": "Amrut Nagar",
+    "TO (destination)": "R.C.F.Colony",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "604L",
+    "FROM (source)": "Ghatkopar Station (West)",
+    "TO (destination)": "Milind Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "605L",
+    "FROM (source)": "Bhandup Station (West).",
+    "TO (destination)": "Tembhipada Ext",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "606L",
+    "FROM (source)": "Bhandup Station (West)",
+    "TO (destination)": "Tembhipada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "607L",
+    "FROM (source)": "Bhandup Station (West)",
+    "TO (destination)": "Bhatti Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "608L",
+    "FROM (source)": "Kanjurmarg Station (West)",
+    "TO (destination)": "Hanuman Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "609L",
+    "FROM (source)": "Kanjurmarg Station (West)",
+    "TO (destination)": "Utkarsha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "610L",
+    "FROM (source)": "Kurla Station (West)",
+    "TO (destination)": "Asalpha Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "611L",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Patel Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "614L",
+    "FROM (source)": "Ghatkopar Station (West)",
+    "TO (destination)": "Kherani Barg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "615L",
+    "FROM (source)": "Bandra Railway.Phatak (East)",
+    "TO (destination)": "Santacruz Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "616L",
+    "FROM (source)": "Santacruz Station (East)",
+    "TO (destination)": "Shivaji Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "618L",
+    "FROM (source)": "Santacruz Station (East)",
+    "TO (destination)": "Datta Mandir Marg",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "619L",
+    "FROM (source)": "Santacruz Station (East)",
+    "TO (destination)": "Juhu Beach",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "621L",
+    "FROM (source)": "Malad Station (West)",
+    "TO (destination)": "Navy Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "624L",
+    "FROM (source)": "Malad Station (East)",
+    "TO (destination)": "AppaPada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "626L",
+    "FROM (source)": "Bandra Bus Station",
+    "TO (destination)": "Chuim Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "627L",
+    "FROM (source)": "Santacruz Station (West)",
+    "TO (destination)": "Mora Village (Juhu)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "628L",
+    "FROM (source)": "Khar Station (West)",
+    "TO (destination)": "Santacruz Station (West)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "630L",
+    "FROM (source)": "Kurla Station (East)",
+    "TO (destination)": "Shivaji Nagar",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "631L",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Konkani Pada",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "700L",
+    "FROM (source)": "Vasantrao Naik Chowk",
+    "TO (destination)": "Mira Rd Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "701L",
+    "FROM (source)": "Kandivli Bus Station",
+    "TO (destination)": "Shrushti (Mira Rd)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "702L",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "Ghod Bunder Village",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "703L",
+    "FROM (source)": "Magathane Depot",
+    "TO (destination)": "Shrushti",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "705L",
+    "FROM (source)": "Gorai Creek",
+    "TO (destination)": "Manori Island",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "707L",
+    "FROM (source)": "Santacruz Depot",
+    "TO (destination)": "Bhayander Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "708L",
+    "FROM (source)": "Din Doshi Bus Station",
+    "TO (destination)": "Bhayander Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "709L",
+    "FROM (source)": "Ghatkopar Station (West)",
+    "TO (destination)": "Bhayander Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "710L",
+    "FROM (source)": "Borivli Station (East)",
+    "TO (destination)": "A.P.M.C. Vashi",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "710E",
+    "FROM (source)": "A.P.M.C. Vashi",
+    "TO (destination)": "Mira Road Station (East)",
+    "": ""
+  },
+  {
+    "BUS NUMBER": "A-432",
+    "FROM (source)": "Kurla Bus Station East",
+    "TO (destination)": "Pink Corner",
+    "STOPS": [
+      "Kurla Bus Station East",
+      "Nehru Nagar",
+      "Kamgar Nagar",
+      "Thakkar Bappa Colony",
+      "Umarshi Bappa Chowk",
+      "Bhakti Bhavan",
+      "Sindhi Society Gymkhana",
+      "Swami Vivekanand College",
+      "Swami Vivekanand High School",
+      "Lal Dongar",
+      "Dr Babasaheb Ambedkar Nagar",
+      "Pink Corner"
+    ],
+    "RETURN STOPS": [
+      "Pink Corner",
+      "Bhakti Bhavan",
+      "Umarshi Bappa Chowk",
+      "Thakkar Bappa Colony",
+      "Kamgar Nagar",
+      "Nehru Nagar",
+      "Kurla Bus Station East"
+    ]
+  }
+]
